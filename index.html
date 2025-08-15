@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Независимая Соня — Пульт</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="greet">Привет!</h1>
+    <p class="subtitle">Панель режимов «Сони». Выбери режим:</p>
+
+    <div class="traffic">
+      <button class="light green" id="btn-green" aria-label="Полный режим">🟢</button>
+      <button class="light yellow" id="btn-yellow" aria-label="Частичный режим">🟡</button>
+      <button class="light red" id="btn-red" aria-label="Сон">🔴</button>
+    </div>
+
+    <p class="hint">Нажми на цвет. Имя запоминается локально, без интернета.</p>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
